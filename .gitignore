@@ -1,0 +1,44 @@
+### SBT / Scala / JVM
+target/
+project/target/
+project/project/
+project/metals.sbt
+.bsp/
+
+### Metals / Bloop (Scala tooling)
+.metals/
+.bloop/
+
+### IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+### VS Code
+.vscode/
+
+### Logs / temp
+logs/
+*.log
+tmp/
+temp/
+
+### OS-specific
+.DS_Store
+Thumbs.db
+
+### Build artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+### Python / scripts helpers (si utilisés)
+__pycache__/
+*.pyc
+
+### Coverage / reports
+target/scala-*/scoverage-report/
+
+
